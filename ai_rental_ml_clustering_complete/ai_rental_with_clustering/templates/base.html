@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AI Rental with ML Clustering{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    {% if session.user_id %}
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="{{ url_for('index') }}" class="navbar-brand">🏠 AI Rental + ML</a>
+                <div class="navbar-nav">
+                    <span class="nav-text">👋 {{ username }}</span>
+                    {% if session.role == 'admin' %}
+                        <span class="admin-badge">🛡️ Admin</span>
+                    {% endif %}
+                    <a href="{{ url_for('index') }}" class="nav-link">🏠 Home</a>
+                    <a href="{{ url_for('ml_analytics') }}" class="nav-link">🤖 ML Analytics</a>
+                    {% if session.role == 'admin' %}
+                        <a href="{{ url_for('admin_dashboard') }}" class="nav-link">🛡️ Admin</a>
+                    {% endif %}
+                    <a href="{{ url_for('logout') }}" class="nav-link">🚪 Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    {% endif %}
+
+    <div class="container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            <div class="flash-messages">
+              {% for category, message in messages %}
+                <div class="alert alert-{{ category }}">
+                  {{ message }}
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+        {% endwith %}
+        {% block content %}{% endblock %}
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

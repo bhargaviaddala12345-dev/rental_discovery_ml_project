@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block title %}Search Results{% endblock %}
+{% block content %}
+<div class="welcome-message">
+    <div class="welcome-text">🔍 Search Results</div>
+    <p class="welcome-subtitle">{{ city }}</p>
+</div>
+
+{% if listings %}
+<div class="glass-card results-summary">
+    <h3 class="results-title">📊 Found {{ listings|length }} Properties</h3>
+    {% if show_filter is not defined or show_filter != False %}
+    <div class="filter-buttons">
+        <button class="filter-btn" onclick="filterByAC('{{ city }}', 'AC')">❄️ AC Only</button>
+        <button class="filter-btn" onclick="filterByAC('{{ city }}', 'Non-AC')">🌬️ Non-AC Only</button>
+    </div>
+    {% endif %}
+</div>
+
+{% for listing in listings %}
+<div class="glass-card listing-card">
+    <div class="listing-header">
+        <div>
+            <h3 class="listing-title">🏠 {{ listing.area }}, {{ listing.city }}</h3>
+            {% if listing.cluster_label %}
+            <span class="cluster-badge cluster-{{ listing.cluster_id }}">
+                🤖 {{ listing.cluster_label }}
+            </span>
+            {% endif %}
+        </div>
+        <div class="listing-price">💰 ₹{{ listing.price }}/mo</div>
+    </div>
+
+    <div class="listing-details">
+        <div class="detail-item">🛏️ {{ listing.bedrooms }} Bedrooms</div>
+        <div class="detail-item">🚿 {{ listing.bathrooms }} Bathrooms</div>
+        <div class="detail-item">📐 {{ listing.size_sqft }} sqft</div>
+        <div class="detail-item">{% if listing.furnished %}🪑 Furnished{% else %}📦 Unfurnished{% endif %}</div>
+        <div class="detail-item">{% if listing.ac_type == 'AC' %}❄️ AC{% else %}🌬️ Non-AC{% endif %}</div>
+        <div class="detail-item">🗓️ {{ listing.age_years }} years</div>
+    </div>
+
+    <div class="listing-description">
+        <h4>📝 Description</h4>
+        <p>{{ listing.description }}</p>
+    </div>
+
+    <div class="listing-amenities">
+        <h4>🎯 Amenities</h4>
+        <p>{{ listing.amenities }}</p>
+    </div>
+
+    <div class="listing-contact">
+        <h4>📞 Contact</h4>
+        <p><strong>Name:</strong> {{ listing.owner_name }}</p>
+        <p><strong>Phone:</strong> <a href="tel:{{ listing.owner_contact }}">{{ listing.owner_contact }}</a></p>
+    </div>
+</div>
+{% endfor %}
+
+{% else %}
+<div class="glass-card no-results">
+    <h3>😔 No Properties Found</h3>
+    <p>Try different city or cluster filter</p>
+</div>
+{% endif %}
+
+<div class="glass-card">
+    <a href="{{ url_for('index') }}" class="btn btn-secondary">🔙 Search Again</a>
+</div>
+{% endblock %}

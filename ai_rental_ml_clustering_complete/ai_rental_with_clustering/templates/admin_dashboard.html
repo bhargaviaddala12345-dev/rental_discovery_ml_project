@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block content %}
+<div class="welcome-message">
+    <div class="welcome-text">🛡️ Admin Dashboard</div>
+    <p class="welcome-subtitle">System Management & ML Analytics</p>
+</div>
+
+<div class="glass-card">
+    <h2>📊 System Stats</h2>
+    <div class="admin-stats-grid">
+        <div class="admin-stat-card">
+            <div class="stat-icon">👥</div>
+            <div class="stat-info">
+                <div class="stat-number">{{ total_users }}</div>
+                <div class="stat-label">Total Users</div>
+            </div>
+        </div>
+        <div class="admin-stat-card">
+            <div class="stat-icon">🔓</div>
+            <div class="stat-info">
+                <div class="stat-number">{{ total_logins }}</div>
+                <div class="stat-label">Logins</div>
+            </div>
+        </div>
+        <div class="admin-stat-card">
+            <div class="stat-icon">🔍</div>
+            <div class="stat-info">
+                <div class="stat-number">{{ total_searches }}</div>
+                <div class="stat-label">Searches</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% if cluster_stats %}
+<div class="glass-card">
+    <h2>🤖 ML Cluster Summary</h2>
+    <div class="cluster-summary">
+        {% for label, stats in cluster_stats.items() %}
+        <div class="summary-item">
+            <strong>{{ label }}:</strong> {{ stats.count }} properties (Avg: ₹{{ stats.avg_price }})
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+
+<div class="glass-card">
+    <div class="section-header">
+        <h3>👥 User Management</h3>
+        <a href="{{ url_for('admin_add_user') }}" class="btn btn-success">➕ Add User</a>
+    </div>
+
+    <div class="users-table-container">
+        <table class="users-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for user in users %}
+                <tr>
+                    <td>{{ user.id }}</td>
+                    <td>{{ user.username }}</td>
+                    <td>{{ user.email }}</td>
+                    <td><span class="role-badge role-{{ user.role }}">{{ user.role }}</span></td>
+                    <td>
+                        <a href="{{ url_for('admin_edit_user', user_id=user.id) }}" class="action-btn">✏️ Edit</a>
+                        {% if user.id != session.user_id %}
+                        <a href="{{ url_for('admin_delete_user', user_id=user.id) }}" 
+                           class="action-btn delete-btn" onclick="return confirm('Delete user?')">🗑️ Delete</a>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="glass-card">
+    <a href="{{ url_for('index') }}" class="btn btn-primary">🏠 Home</a>
+</div>
+{% endblock %}

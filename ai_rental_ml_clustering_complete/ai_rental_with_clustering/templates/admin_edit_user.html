@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Edit User{% endblock %}
+{% block content %}
+<div class="welcome-message">
+    <div class="welcome-text">✏️ Edit User</div>
+</div>
+
+<div class="glass-card">
+    <form method="POST" class="login-form">
+        <h2>Edit: {{ user.username }}</h2>
+
+        <div class="form-group">
+            <label for="username">👤 Username</label>
+            <input type="text" class="form-control" id="username" name="username" value="{{ user.username }}" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">📧 Email</label>
+            <input type="email" class="form-control" id="email" name="email" value="{{ user.email }}" required>
+        </div>
+
+        <div class="form-group">
+            <label for="new_password">🔒 New Password (optional)</label>
+            <input type="password" class="form-control" id="new_password" name="new_password">
+        </div>
+
+        <div class="form-group">
+            <label for="role">🛡️ Role</label>
+            <select class="form-control" id="role" name="role">
+                <option value="user" {% if user.role == 'user' %}selected{% endif %}>User</option>
+                <option value="admin" {% if user.role == 'admin' %}selected{% endif %}>Admin</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="credits">🎯 Credits</label>
+            <input type="number" class="form-control" id="credits" name="credits" value="{{ user.credits }}">
+        </div>
+
+        <button type="submit" class="btn btn-primary">💾 Update</button>
+        <a href="{{ url_for('admin_dashboard') }}" class="btn btn-secondary">🔙 Back</a>
+    </form>
+</div>
+{% endblock %}

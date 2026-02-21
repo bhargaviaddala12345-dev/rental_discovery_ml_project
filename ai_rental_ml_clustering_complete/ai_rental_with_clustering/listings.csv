@@ -1,0 +1,51 @@
+city,area,price,owner_name,owner_contact,bedrooms,bathrooms,size_sqft,furnished,age_years,amenities,description,ac_type
+Hyderabad,Banjara Hills,35000,Rajesh Kumar,9000000001,3,3,2000,True,1,"Lift, Security, Swimming Pool, Gym, Parking",Ultra-luxury 3BHK in prestigious Banjara Hills with world-class amenities and modern facilities,AC
+Hyderabad,HITEC City,28000,Priya Sharma,9000000002,2,2,1400,True,2,"AC, Lift, Security, Parking, Gym",Premium 2BHK in IT hub perfect for tech professionals with excellent connectivity,AC
+Hyderabad,Gachibowli,32000,Suresh Reddy,9000000003,3,2,1800,True,1,"Lift, Security, Parking, Swimming Pool, Garden",Luxury 3BHK in tech corridor Gachibowli with top-notch facilities,AC
+Hyderabad,Kondapur,22000,Lakshmi Devi,9000000004,2,2,1200,True,3,"Security, Parking, Lift, Gym",Modern 2BHK in developing Kondapur with good amenities,AC
+Hyderabad,Madhapur,25000,Venkat Rao,9000000005,2,2,1300,True,2,"AC, Security, Parking, Gym, Pool",Well-located 2BHK near HITEC City with premium facilities,AC
+Hyderabad,Kukatpally,18000,Madhavi Reddy,9000000006,3,2,1500,False,4,"Security, Parking, Garden, Water Supply",Spacious 3BHK house in residential Kukatpally area,Non-AC
+Hyderabad,Miyapur,15000,Krishna Murthy,9000000007,2,1,1000,False,5,"Security, Water Supply, Parking",Affordable 2BHK in Miyapur with basic amenities,Non-AC
+Hyderabad,Ameerpet,20000,Ramya Devi,9000000008,2,2,1100,True,3,"Security, Parking, Lift",Central 2BHK in commercial Ameerpet area,AC
+Vijayawada,Benz Circle,20000,Srinivas Rao,9000000009,3,2,1600,True,2,"Lift, Security, Parking, Gym",Premium 3BHK in prime Benz Circle location with modern amenities,AC
+Vijayawada,Governorpet,16000,Anita Singh,9000000010,2,2,1200,False,4,"Security, Garden, Water Supply",Comfortable 2BHK house in peaceful Governorpet,Non-AC
+Vijayawada,Labbipet,22000,Arjun Reddy,9000000011,3,2,1700,True,1,"AC, Lift, Security, Parking, Gym",Modern 3BHK apartment in commercial Labbipet area,AC
+Vijayawada,Patamata,12000,Kavitha Sharma,9000000012,2,1,900,False,5,"Security, Water Supply",Budget 2BHK in Patamata with basic facilities,Non-AC
+Vijayawada,Moghalrajpuram,25000,Ravi Kumar,9000000013,3,3,1800,True,2,"Lift, Security, Parking, Swimming Pool, Gym",Luxury 3BHK with premium amenities in upscale area,AC
+Guntur,Brodipet,17000,Sunitha Reddy,9000000014,2,2,1300,True,3,"Lift, Security, Parking, Water Supply",Well-maintained 2BHK in central Brodipet,AC
+Guntur,Arundelpet,13000,Prasad Rao,9000000015,3,1,1400,False,5,"Security, Garden, Water Supply",Traditional 3BHK house with garden in peaceful area,Non-AC
+Guntur,Kothapet,15000,Balaji Reddy,9000000016,2,2,1100,True,2,"AC, Security, Lift, Parking",Brand new 2BHK apartment with modern facilities,AC
+Guntur,Pattabhipuram,10000,Padma Devi,9000000017,2,1,800,False,6,"Security, Water Supply",Affordable 2BHK suitable for students and professionals,Non-AC
+Guntur,Syamalanagar,18000,Gopala Krishna,9000000018,3,2,1500,True,2,"Lift, Security, Parking, Gym, Water Supply",Premium 3BHK with gym facilities in well-connected area,AC
+Tirupati,Car Street,16000,Sita Lakshmi,9000000019,2,1,1000,True,3,"Security, Temple View, Parking",Sacred 2BHK with beautiful temple view in historic area,Non-AC
+Tirupati,Alipiri,19000,Rama Rao,9000000020,3,2,1400,True,2,"AC, Security, Parking, Temple Access",Modern 3BHK near Alipiri with convenient temple access,AC
+Tirupati,Renigunta,11000,Narayana Reddy,9000000021,2,1,900,False,4,"Security, Garden, Water Supply",Budget 2BHK house in Renigunta with peaceful environment,Non-AC
+Tirupati,Chandragiri,14000,Kamala Devi,9000000022,2,2,1100,True,3,"Security, Water Supply, Parking",Well-located 2BHK in historic Chandragiri area,AC
+Nellore,Trunk Road,13000,Venkateswara Rao,9000000023,2,1,800,False,4,"Security, Water Supply",Basic 2BHK on main road with good connectivity,Non-AC
+Nellore,Vedayapalem,16000,Ramalakshmi,9000000024,2,2,1200,True,2,"Security, Parking, Water Supply, Lift",Comfortable 2BHK in residential area with modern amenities,AC
+Nellore,Pogathota,18000,Srinivasa Reddy,9000000025,3,2,1500,True,1,"AC, Security, Lift, Parking, Gym",New 3BHK apartment with premium facilities,AC
+Nellore,Dargamitta,9000,Padmavathi,9000000026,1,1,600,False,6,"Security",Affordable 1BHK suitable for bachelors,Non-AC
+Nellore,Stonehousepet,15000,Rama Krishna,9000000027,2,2,1100,True,3,"Security, Parking, Water Supply, Lift",Well-located 2BHK in central area,AC
+Warangal,Hanamkonda,15000,Chandra Sekhar,9000000028,2,2,1200,True,2,"Security, Parking, Water Supply",Comfortable 2BHK in historic Hanamkonda,AC
+Warangal,Kazipet,12000,Manjula Devi,9000000029,2,1,900,False,4,"Security, Railway Access",Budget 2BHK in railway town with good transport,Non-AC
+Warangal,Subedari,17000,Subba Reddy,9000000030,3,2,1400,True,1,"AC, Security, Parking, Lift",Modern 3BHK apartment in commercial area,AC
+Warangal,Parkal,10000,Lakshmi Narayana,9000000031,2,1,800,False,5,"Security, Garden",Peaceful 2BHK house in suburban area with garden,Non-AC
+Kurnool,Kothapet,14000,Rajasekhar Reddy,9000000032,2,2,1100,True,3,"Security, Parking, Water Supply",Well-maintained 2BHK in central Kothapet,AC
+Kurnool,Bellary Road,10000,Vasantha Devi,9000000033,1,1,700,False,4,"Security, Highway Access",Affordable 1BHK on main highway with good connectivity,Non-AC
+Kurnool,Adoni,13000,Ramesh Reddy,9000000034,2,2,1200,True,2,"Security, Parking, Water Supply, Lift",Spacious 2BHK in developing Adoni area,AC
+Kurnool,Yemmiganur,11000,Saraswathi,9000000035,2,1,900,False,5,"Security, Garden, Water Supply",Simple 2BHK with garden in peaceful area,Non-AC
+Anantapur,Kalyanadurgam,10000,Nagamani Devi,9000000036,2,1,800,False,4,"Security, Water Supply",Affordable 2BHK in historic town,Non-AC
+Anantapur,Hindupur,12000,Subba Reddy,9000000037,2,2,1000,True,2,"Security, Parking, Water Supply",Modern 2BHK in commercial Hindupur,AC
+Anantapur,Tadipatri,9000,Rajeswari,9000000038,1,1,600,False,5,"Security",Budget-friendly 1BHK in Tadipatri town,Non-AC
+Anantapur,Kadiri,11000,Siva Kumar,9000000039,2,2,900,True,3,"Security, Parking, Water Supply",Well-located 2BHK with good amenities,Non-AC
+Anantapur,Guntakal,13000,Mahalakshmi,9000000040,3,2,1300,True,1,"AC, Security, Lift, Parking",New 3BHK apartment in railway junction,AC
+Rajahmundry,Danavaipeta,16000,Seetha Rama Raju,9000000041,2,2,1200,True,2,"Security, River View, Parking",Beautiful 2BHK with Godavari river view,AC
+Rajahmundry,Morampudi,14000,Gowri Devi,9000000042,3,2,1400,False,3,"Security, Garden, Water Supply",Spacious 3BHK house with garden near river,Non-AC
+Rajahmundry,Kadiam,12000,Rama Krishna,9000000043,2,1,900,True,4,"Security, Parking, Garden",Traditional 2BHK in nursery town Kadiam,Non-AC
+Rajahmundry,Kovvur,13000,Lakshmi Devi,9000000044,2,2,1000,True,2,"Security, Water Supply, Parking, Lift",Well-maintained 2BHK in developing area,AC
+Vizianagaram,Bobbili,9000,Appa Rao,9000000045,2,1,800,False,4,"Security, Garden, Hill View",Peaceful 2BHK in hill station with scenic views,Non-AC
+Vizianagaram,Parvathipuram,10000,Uma Devi,9000000046,2,2,900,True,3,"Security, Water Supply, Parking",Comfortable 2BHK in agency area,Non-AC
+Vizianagaram,Nellimarla,11000,Kamala Devi,9000000047,2,2,1000,True,2,"Security, Parking, Water Supply",Modern 2BHK in commercial area,AC
+Kadapa,Proddatur,12000,Venkateswara Reddy,9000000048,2,2,1000,True,3,"Security, Parking, Water Supply",Well-located 2BHK in commercial area,AC
+Kadapa,Rajampet,10000,Subbalakshmi,9000000049,2,1,800,False,4,"Security, Garden",Traditional 2BHK with garden,Non-AC
+Kadapa,Jammalamadugu,9000,Narasimha Reddy,9000000050,1,1,600,False,5,"Security",Simple 1BHK in historic town,Non-AC

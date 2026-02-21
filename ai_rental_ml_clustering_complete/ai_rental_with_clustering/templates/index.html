@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block title %}Home - AI Rental ML{% endblock %}
+{% block content %}
+<div class="welcome-message">
+    <div class="welcome-text">🤖 AI Rental Discovery</div>
+    <p class="welcome-subtitle">Machine Learning Clustering + Geolocation Search</p>
+</div>
+
+<div class="glass-card search-card">
+    <form method="POST" action="{{ url_for('search') }}" class="search-form">
+        <h2 class="form-title">🔍 Smart Property Search</h2>
+
+        <div class="search-container">
+            <div class="form-group">
+                <label for="city">📍 City Name</label>
+                <input type="text" class="form-control" id="city" name="city" 
+                       placeholder="Type city name..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="cluster_filter">🤖 ML Cluster Filter (Optional)</label>
+                <select class="form-control" id="cluster_filter" name="cluster_filter">
+                    <option value="">All Properties</option>
+                    <option value="budget">💰 Budget Friendly</option>
+                    <option value="mid-range">🏘️ Mid-Range Value</option>
+                    <option value="premium">⭐ Premium Quality</option>
+                    <option value="luxury">💎 Luxury Elite</option>
+                </select>
+            </div>
+
+            <div class="or-divider">
+                <span>OR</span>
+            </div>
+
+            <div class="form-group">
+                <button type="button" id="locationBtn" class="location-btn">
+                    📍 Use My Location
+                </button>
+                <div id="locationStatus"></div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">🔍 Search Properties</button>
+    </form>
+</div>
+
+{% if cluster_stats %}
+<div class="glass-card">
+    <h3 class="features-title">🤖 ML Cluster Distribution</h3>
+    <div class="cluster-cards">
+        {% for label, stats in cluster_stats.items() %}
+        <div class="cluster-card">
+            <div class="cluster-icon">
+                {% if loop.index == 1 %}💰
+                {% elif loop.index == 2 %}🏘️
+                {% elif loop.index == 3 %}⭐
+                {% else %}💎{% endif %}
+            </div>
+            <h4>{{ label }}</h4>
+            <div class="cluster-stats">
+                <p><strong>Properties:</strong> {{ stats.count }}</p>
+                <p><strong>Avg Price:</strong> ₹{{ stats.avg_price }}/mo</p>
+                <p><strong>Price Range:</strong> ₹{{ stats.min_price }}-{{ stats.max_price }}</p>
+                <p><strong>Avg Size:</strong> {{ stats.avg_size }} sqft</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+{% endblock %}

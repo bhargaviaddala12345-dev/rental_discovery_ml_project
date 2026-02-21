@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Add User{% endblock %}
+{% block content %}
+<div class="welcome-message">
+    <div class="welcome-text">➕ Add User</div>
+</div>
+
+<div class="glass-card">
+    <form method="POST" class="login-form">
+        <h2>Create User</h2>
+
+        <div class="form-group">
+            <label for="username">👤 Username</label>
+            <input type="text" class="form-control" id="username" name="username" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">📧 Email</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">🔒 Password</label>
+            <input type="password" class="form-control" id="password" name="password" required>
+        </div>
+
+        <div class="form-group">
+            <label for="role">🛡️ Role</label>
+            <select class="form-control" id="role" name="role">
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">✅ Create</button>
+        <a href="{{ url_for('admin_dashboard') }}" class="btn btn-secondary">🔙 Back</a>
+    </form>
+</div>
+{% endblock %}
